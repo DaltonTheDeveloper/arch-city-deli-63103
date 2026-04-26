@@ -1,0 +1,32 @@
+{
+  "name": "Arch City Deli",
+  "tagline": "Your neighborhood spot for the best deli sandwiches in St. Louis",
+  "about": "Welcome to Arch City Deli, a proud Saint Louis original! We're more than just a place to grab a bite; we're a part of this community. We believe in good food, good company, and good old-fashioned hospitality. Whether you're a lifelong resident or just passing through, come on down and taste the local flavor. We put a little bit of STL love into every sandwich we make.",
+  "services": [
+    {
+      "name": "Signature Sandwiches",
+      "description": "Crafted with the freshest ingredients, our signature sandwiches are piled high and packed with flavor. A true taste of St. Louis!"
+    },
+    {
+      "name": "Deli Classics",
+      "description": "Enjoy all your favorite deli staples, from classic Reubens to hearty Italian combos. Always made with care and quality."
+    },
+    {
+      "name": "Catering Services",
+      "description": "Planning an event? Let us handle the food. We offer delicious deli platters and sandwich trays perfect for any occasion."
+    }
+  ],
+  "phone": "+1 314-621-5999",
+  "address": "430 South 15th Street, Saint Louis, MO, 63103",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63103",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#243a24",
+    "accent": "#744394"
+  },
+  "recommended_domain": "archcitydeli.us",
+  "template": "bold"
+}
